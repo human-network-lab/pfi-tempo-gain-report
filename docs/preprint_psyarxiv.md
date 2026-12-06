@@ -54,5 +54,7 @@ analysis plan; amended 14 May 2026, after data collection — see the report).
 
 **Link to OSF project:** ysd2n.
 
-**Funding:** National Science Centre, Poland, PRELUDIUM-24,
-UMO-2025/57/N/HS6/02345.
+**Funding:** carried out within the National Science Centre, Poland,
+PRELUDIUM-24 project UMO-2025/57/N/HS6/02345; participant payments funded by
+the Institute of Advanced Studies, NCU, through the Neurotechnology
+Scientific Students Club (Koło Naukowe Neurotechnologii).

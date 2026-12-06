@@ -32,9 +32,14 @@ ratio-error measure.
 **Amendment timing.** All sessions (18 III – 29 IV 2026) ran after the
 registration (16 III) and before the amendment (14 V) that switched H1 from
 AE-CRP to MPE. The amendment's justification says otherwise; the report does
-not repeat it and treats H1 as registered after data collection. Whether data
-were viewed before 14 V is open (AL, KF).
+not repeat it and treats H1 as registered after data collection. No data were
+viewed before 14 V (AL, 6 XII 2026).
 
-**Open, for AL:** sex codes in `Badanie FLOW.xlsx` and `demographics.csv`
-disagree for 8 people; MFQ administration mode (paper vs in VR); co-authors;
-ethics number; SPARC cut-off is 20 Hz as implemented in the study code.
+**Settled with AL (6 XII 2026).** Sex is not reported: the two records
+disagree for 8 people and AL does not know the source of truth (sex must not be
+inferred from names). Momentary flow was recorded on paper by the experimenter
+(deviation from "inside VR"). Ethics and headset as in the VR flow validation
+study: Research Ethics Committee, Faculty of Philosophy and Social Sciences
+NCU, decision 31/2025; Meta Quest 3. Authors: AL, Magdalena Żelazna, Albert
+Łukasik, Karolina Finc (order as in the VFS manuscript; roles to confirm).
+SPARC cut-off is 20 Hz as implemented in the study code.

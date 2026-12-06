@@ -40,4 +40,5 @@ Layout and the numbers pipeline follow the lab's vr-flow-validation
 manuscript. `sparc.py` and `coordination.py` are copied unchanged from the
 study repository (human-network-lab/polyrhythm-flow-interoception, 63c87a2).
 
-Funding: NCN PRELUDIUM-24, UMO-2025/57/N/HS6/02345.
+Funding: National Science Centre, Poland, PRELUDIUM-24, UMO-2025/57/N/HS6/02345.
+Licence: MIT (code). Raw data are not public (consent covers anonymous use only).

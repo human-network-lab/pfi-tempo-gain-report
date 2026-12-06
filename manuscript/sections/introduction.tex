@@ -1,0 +1,42 @@
+\section{Introduction}
+
+Tracing tasks measure accuracy as the distance between where a person's
+movement puts a point and where a target curve says it should be. In
+bimanual coordination, integrated Lissajous feedback turns a hard
+polyrhythm into a tracing task: each hand drives one coordinate of a point,
+and the required frequency ratio becomes a closed figure on the screen
+\citep{kovacs2009}. The mean distance of the point from that figure, mean
+path error (MPE), is then a natural index of how well the two hands
+coordinate.
+
+MPE is defined in space alone, yet the tracer makes two other choices that
+the metric does not see. The first is size. A trace that follows the
+figure perfectly in shape but a little larger or smaller than the target
+lies off the curve along its whole length, so MPE grows with the size
+mismatch even when timing is flawless. The second is tempo. A given error
+in timing displaces the point further along the curve when the figure is
+traced faster, so a tracer who is equally precise in time scores worse in
+space at a higher tempo. This is the familiar trade-off between speed and
+accuracy \citep{fitts1954,heitz2014}, here built into the metric itself.
+Neither choice is a nuisance that experimenters can assume away when the
+task is self-paced and the mapping from hand to screen depends on a
+calibration.
+
+This short report examines both choices in the Polyrhythm--Flow--Interoception
+(PFI) study, a preregistered virtual-reality (VR) experiment in which adults
+traced Lissajous figures at three frequency ratios. The study registered
+two hypotheses. H1 predicted that MPE would fall from the first to the third
+run of each ratio, as practice improved coordination. H2 predicted that
+momentary flow ratings would rise with movement smoothness, measured with
+the spectral arc length (SPARC) \citep{balasubramanian2012,balasubramanian2015}.
+Participants set their own tempo and had been instructed to favour speed
+and continuity over spatial accuracy, which makes both size and tempo free
+to vary within and between people.
+
+We first report both hypotheses as registered, with the deviations from the
+registration and the timing of its amendment. We then decompose MPE into
+movement size (gain), tempo and a scale-free path error, at the level of
+runs within a person and at the level of differences between people, and
+use a simulation to show how size and tempo enter the metric by
+construction. We close with what this means for H1 and H2 and with
+recommendations for studies that use path error.

@@ -1,0 +1,71 @@
+% Short report: tempo and movement size in the path-error metric of the
+% Polyrhythm-Flow-Interoception (PFI) study (OSF ysd2n), PFI data only.
+% github.com/human-network-lab/pfi-tempo-gain-report
+% Layout and numbers pipeline copied from the lab's vr-flow-validation
+% manuscript (REVTeX, two columns). Plan (AL, 6 XII 2026): preprint on
+% PsyArXiv linked to OSF ysd2n first, then a methods journal.
+% `make` builds main.pdf; `make check-numbers` checks the text.
+\documentclass[aps, pre, reprint, a4paper, superscriptaddress, nofootinbib,
+  amsmath, amssymb]{revtex4-2}
+\usepackage{preprint}
+\graphicspath{{../reports/figures/}{figures/}}
+
+% Results quoted in the text, one macro each (numbers.tex, make numbers).
+\input{numbers}
+
+% Estimate with 95% CI and p: \est{b}{low}{high}{p-macro}, p-macros carry
+% their relation ("= .053", "< .001").
+\newcommand{\est}[4]{#1 [#2, #3], $p\,#4$}
+\newcommand{\rci}[4]{$r = #1$ [#2, #3], $p\,#4$}
+\newcommand{\Hz}{\,Hz}
+
+\setcitestyle{authoryear,round,semicolon,aysep={,},yysep={,}}
+\bibliographystyle{apa-doi}
+
+\begin{document}
+
+\title{How tempo and movement size enter path error: a short report on a
+preregistered bimanual polyrhythm study in virtual reality}
+
+\author{Adam Lewartowski}
+\email{\tbd{corresponding e-mail}}
+\affiliation{Institute of Advanced Studies, Nicolaus Copernicus University in Toru\'n, Toru\'n, Poland}
+\author{\tbd{co-authors and their order: KF; the people who ran the sessions}}
+\affiliation{\tbd{affiliations}}
+
+\date{\today}
+
+\begin{abstract}
+Path error, the distance of a traced point from a target curve, is a
+common accuracy measure in tracing and coordination tasks. It is defined in
+space alone, yet a tracer also chooses how large and how fast to move. In
+a preregistered study, \Nsub{} standing adults traced Lissajous figures at
+2:3, 3:4 and 4:5 in virtual reality, each hand driving one coordinate,
+three self-paced 90-s runs per ratio. The registered hypothesis that mean
+path error (MPE) falls over runs was not supported: MPE rose
+(\est{$b = \HoneInter$}{\HoneInterLow}{\HoneInterHigh}{\HoneInterP} per run
+with a random intercept; \est{$b = \HoneSlope$}{\HoneSlopeLow}{\HoneSlopeHigh}{\HoneSlopeP}
+in the registered random-slope model). Over the same runs participants
+traced larger and faster figures, and with movement size (gain) in the
+model the rise vanished (\est{$b = \AdjGain$}{\AdjGainLow}{\AdjGainHigh}{\AdjGainP}).
+Between participants, tempo explained \RsqPctTempo\% of the variance in
+mean MPE; the quarter with the lowest error moved \QTempoRatio{} times
+slower than the rest, and rescaling each trace to the target's size left
+this dependence in place. Within participants, run-to-run changes in gain
+drove MPE, and rescaling removed them. Movement smoothness was not associated
+with momentary flow in any specification. MPE, as registered, mixes accuracy
+with two choices of the tracer. We recommend reporting gain, tempo and a
+scale-free path error next to it, and designs that fix or record tempo.
+\end{abstract}
+
+\maketitle
+
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/statements}
+
+\bibliography{references}
+
+\end{document}

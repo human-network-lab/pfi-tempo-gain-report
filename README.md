@@ -1,0 +1,43 @@
+# PFI short report: tempo and movement size in path error
+
+Short report from the Polyrhythm–Flow–Interoception (PFI) study (OSF
+[ysd2n](https://osf.io/ysd2n)): in a self-paced bimanual Lissajous task in VR,
+mean path error (MPE) mixes accuracy with how large (gain) and how fast
+(tempo) people trace. H1 and H2 are re-run exactly as registered, with a
+deviations table and the amendment's timing disclosed.
+
+**Report:** [`manuscript/main.pdf`](manuscript/main.pdf). Placeholders in
+⟦double brackets⟧ are open points for the authors.
+
+## Reproduce
+
+```bash
+uv sync --extra dev            # Python 3.12 environment from uv.lock
+make all                       # scripts 01-08, numbers.tex, strict check, PDF
+```
+
+Raw data are not in the repository; see [`docs/data.md`](docs/data.md).
+`make test` runs the unit tests; `make -C manuscript check-numbers` checks
+that no number in the text is typed by hand.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `scripts/01_runs_table.py` | per-run QC, MPE, gain, scale-free MPE, tempo, SPARC, phase locking from the raw logs |
+| `scripts/02_questionnaires.py` | momentary flow per run; age (and sex) |
+| `scripts/03_session_dates.py` | session dates against registration and amendment |
+| `scripts/04_h1_registered.py` | H1 model as registered, on MPE and its components |
+| `scripts/05_h2_registered.py` | H2 model as registered, plus variants |
+| `scripts/06_confounds.py` | between/within decomposition (exploratory) |
+| `scripts/07_simulation.py` | synthetic tracers: how gain and tempo enter MPE |
+| `scripts/08_figures.py` | figures 1–7 |
+| `manuscript/` | REVTeX report; `make_numbers.py` writes every quoted number |
+| `preregistration/` | OSF ysd2n, original and amended, verbatim |
+| `docs/decisions/` | analytic decisions |
+
+Layout and the numbers pipeline follow the lab's vr-flow-validation
+manuscript. `sparc.py` and `coordination.py` are copied unchanged from the
+study repository (human-network-lab/polyrhythm-flow-interoception, 63c87a2).
+
+Funding: NCN PRELUDIUM-24, UMO-2025/57/N/HS6/02345.

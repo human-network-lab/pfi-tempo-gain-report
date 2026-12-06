@@ -1,0 +1,192 @@
+\section{Methods}
+
+\subsection{Registration and its timing}
+
+The study was registered on the Open Science Framework (OSF) on 16 March
+2026 (\url{https://osf.io/ysd2n}), with the absolute error of continuous
+relative phase (AE-CRP) as the outcome of H1. An amendment approved on 14
+May 2026 replaced it with MPE, defined the target curve and the exclusion
+criteria, and made AE-CRP a secondary outcome; H2 was unchanged in
+substance. Both versions are kept verbatim in the repository.
+
+Sessions ran from \DateFirst{} to \DateLast{}: every session took place
+after the registration and before the amendment. The change of primary
+outcome was therefore made after data collection had ended. The
+amendment's justification describes it as filed early in data collection;
+the session records show that this is not correct, and we do not repeat
+it. Its foreknowledge field states that data from 31 participants had been
+collected and had been neither inspected nor analysed.
+\tbd{Whether any data were viewed before 14 May 2026: AL and KF to confirm
+and state here.} We therefore read H1 on MPE as a hypothesis registered after
+data collection and before analysis, not as a blind confirmatory test, and
+we report the original outcome's fate in the deviations table
+(Table~\ref{tab:deviations}).
+
+\subsection{Participants}
+
+Adults from the academic community took part, with no formal musical
+training, no history of neurological or motor disorders and no more than six
+hours a week of structured sports training in the past six months. Of the
+\Nsessions{} people with a recorded session, \Nsub{} contributed at least
+one run to the analysed sample (age \AgeMean{} $\pm$ \AgeSd{} years, range
+\AgeMin--\AgeMax; \tbd{sex: the two records disagree for eight people, to be
+resolved from the paper forms}). All gave written informed consent;
+\tbd{ethics committee and approval number}.
+
+\subsection{Task}
+
+Participants stood and wore a VR headset (\tbd{model}) with a hand
+controller in each hand. Each hand drove one coordinate of a red dot: the
+left hand the horizontal coordinate, which completes $n$ oscillations per
+figure, and the right hand the vertical coordinate, which completes $m$.
+The target Lissajous figure for the ratio $n{:}m$ was shown, together with
+auditory cues and haptic pulses at points of the trajectory. The ratios
+were presented in a fixed order of rising difficulty, 2:3, 3:4 and 4:5, as
+registered, with three runs of 90~s each, nine runs in all. The application
+did not impose a tempo: participants traced the figure at the speed of
+their choice. During familiarisation they were told to keep their elbows
+close to the body and to favour speed and continuity of movement over
+strict spatial accuracy, as the registration specifies. A calibration step
+mapped each participant's range of movement onto the figure before the
+runs; its parameters were not written to the log. After each run,
+participants rated momentary flow on three items from 1 to 7
+\citep{rheinberg2003,engeser2008}; the score is the mean of the items
+(\tbd{administered on paper between runs, or in VR as registered?}).
+
+\subsection{Data and measures}
+
+The application logged the dot's position at \FpsMean{}~Hz and, for each
+run, the target figure it displayed as a closed spline of 500 vertices. All
+measures were computed from these raw logs; no value was taken from earlier
+derived tables.
+
+\emph{Mean path error.} For every frame, the distance from the dot to the
+nearest point on the displayed spline (point-to-segment distance), averaged
+over the run, in the units of the display, in which the target spans about
+$-1$ to $1$ on each axis.
+
+\emph{Gain.} The root-mean-square (RMS) distance of the trace from the
+target's centroid divided by that of the target: above 1 the trace is larger
+than the figure, below 1 smaller.
+
+\emph{Scale-free MPE.} MPE after the trace was rescaled about the target's
+centroid to a gain of exactly 1. It keeps errors of shape and timing and
+removes the overall size mismatch.
+
+\emph{Tempo.} The dominant frequency of each coordinate (Hann-windowed
+spectrum, frequencies above 0.05~Hz, parabolic refinement of the peak),
+divided by its share of the ratio ($f_x/n$ and $f_y/m$) and averaged:
+figure cycles per second. The ratio of the two frequencies served as a check
+that participants produced the required polyrhythm (median $f_y/f_x$ of
+\ProducedA, \ProducedB{} and \ProducedC{} for 2:3, 3:4 and 4:5).
+
+\emph{Phase locking.} The mean resultant length $R$ of the $n{:}m$
+continuous relative phase computed from the Hilbert phases of the two
+coordinates \citep{lamb2014}; 1 means a constant phase relation.
+
+\emph{Smoothness.} SPARC of the dot's speed, computed for each figure cycle
+(cycles segmented at the turning points of the slower hand) and averaged
+over the run \citep{balasubramanian2015}, as in the study's own code
+(cut-off 20~Hz). Values closer to zero mean smoother movement. A run had a
+median of \CyclesMedian{} cycles; a sensitivity analysis kept only runs with
+at least 8.
+
+\subsection{Quality control and samples}
+
+The registered criterion excludes a run when tracking is lost for more than
+10 consecutive frames. Before analysis, a quality-control (QC) log dated 21
+May 2026 also excluded runs with frozen position for more than 5\% of
+frames, single-frame jumps larger than 0.5 display units, or a frame count
+outside 6400--6500, and all runs of two participants.
+The primary sample follows the QC log's decisions as written:
+\Nanalysed{} of \Nruns{} runs (\Nexcluded{} excluded) from \Nsub{}
+participants. Two sensitivity samples apply the rules mechanically to the
+raw data (\NMechRuns{} runs, \NMechSub{} participants) or apply only the
+registered criterion (\NRegRuns{} runs, \NRegSub{} participants).
+
+\subsection{Statistical models}
+
+H1 was tested with the registered linear mixed model, MPE $\sim$ Run (1--3)
+$\times$ ratio, with a random intercept and a random slope of Run for each
+participant, fitted by restricted maximum likelihood (REML). Ratio was
+sum-coded, so the Run coefficient is the change per run averaged over the
+three ratios; slopes within each ratio came from refits with that ratio as
+the reference level. The random-slope models sat at the boundary (slope
+variance near zero) and did not converge cleanly, so every model is also
+reported with a random intercept only, and conclusions rest on what both
+specifications agree on. The outcome was divided by its standard deviation
+(SD) for fitting and the estimates rescaled to its units. Tests are Wald
+$z$ tests with 95\% confidence intervals (CI). The same model was fitted,
+unchanged, to gain, scale-free MPE, tempo and phase locking, and to MPE
+with gain, and with gain and tempo, as covariates.
+
+H2 was tested with the registered model, momentary flow $\sim$ SPARC + MPE
++ ratio with a random intercept, on runs with a SPARC value, and again with
+tempo and gain added and on runs with at least 8 cycles.
+
+The exploratory decomposition, not registered, used participant means for
+differences between people (Pearson correlations, $n = \Nsub$, and the
+variance in mean MPE explained by gain, tempo or both) and
+repeated-measures correlations for run-to-run covariation within people
+\citep{bakdash2017}. A within--between mixed model \citep{bell2015} entered
+each participant's mean gain and tempo and each run's deviation from them,
+all standardised, together with ratio, for MPE and scale-free MPE. Finally,
+the quarter of participants with the lowest mean MPE was compared with the
+rest.
+
+\subsection{Simulation}
+
+To show how size and tempo enter MPE by construction, we traced the three
+displayed targets of one participant with synthetic tracers at 72~Hz for
+90~s. Each tracer moved along the target at a set tempo (0.02 to 0.30
+figure cycles per second) and a set gain (0.85 to 1.20 in steps of 0.05),
+and each hand read its coordinate at a time perturbed by smooth timing noise
+(Ornstein--Uhlenbeck process, SD 0.08~s, time constant 0.5~s). Every
+simulated tracer is thus equally precise in time. MPE, gain and scale-free
+MPE were computed with the participants' code, with ten replicates per
+cell. The simulation illustrates a mechanism; it is not a model of the
+participants.
+
+\subsection{Software and reproducibility}
+
+Analyses ran in Python 3.12 with NumPy, SciPy, pandas and statsmodels
+\citep{seabold2010}, in an environment pinned by \texttt{uv}. One command
+(\texttt{make all}) regenerates every table, figure and number in this
+report from the raw logs. Every number in the text is written by a script
+into a macro file, and a check rejects any number typed by hand.
+
+\begin{table*}
+\caption{Deviations from the registration (OSF ysd2n, amended 14 May 2026).}
+\label{tab:deviations}
+\begin{ruledtabular}
+\begin{tabular}{p{0.2\textwidth}p{0.3\textwidth}p{0.42\textwidth}}
+Registered & Done & Reason \\ \hline
+H1 outcome AE-CRP (16 March 2026) &
+MPE, by the amendment of 14 May 2026 &
+The amendment post-dates all data collection (see text); AE-CRP, the
+secondary outcome, is outside the scope of this report. \\
+MPE to the analytic curve $(\sin nt, \sin mt)$ &
+MPE to the spline the application displayed in each run &
+The displayed figure is what participants traced; the analytic curve is
+not identical to it. \\
+Exclusion: tracking lost for more than 10 frames &
+QC log of 21 May 2026 (frozen frames, jumps, frame count, two participants) &
+Logged before analysis; the registered-only and mechanical samples are
+reported as sensitivity analyses. \\
+SPARC cycles excluded when dot speed falls below 0.01~m/s &
+Not applied; runs with fewer than 8 cycles in a sensitivity analysis &
+Positions are logged in display units, not metres, so the threshold is
+undefined. \\
+Satterthwaite degrees of freedom &
+Wald $z$ tests &
+Not available for these models in statsmodels. \\
+Random intercept and random slope of Run &
+Fitted, and reported with a random-intercept model &
+Slope variance at the boundary; the random-slope fits did not converge
+cleanly. \\
+Momentary flow rated inside VR &
+\tbd{to confirm} &
+\tbd{mode of administration from the session records} \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}

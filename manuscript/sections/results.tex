@@ -1,0 +1,261 @@
+\section{Results}
+
+\subsection{What participants did}
+
+Participants produced the required polyrhythms: the median ratio of the
+two hands' frequencies was \ProducedA{} at 2:3, \ProducedB{} at 3:4 and
+\ProducedC{} at 4:5. They did so at very different speeds. Participant mean
+tempo ranged from \TempoSubMin{} to \TempoSubMax{} figure cycles per second
+(mean over runs \TempoMean\Hz), and participant mean gain from \GainSubMin{}
+to \GainSubMax. Mean MPE over runs was \MpeMean{} display units.
+Figure~\ref{fig:task} shows the three targets and one run of the slowest
+and of the fastest participant on the same figure: the slow trace lies on
+the curve, the fast one spreads around it and is larger.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig1_task}
+\caption{The task and two ways of doing it. (a) The three target figures as
+displayed; the left hand drives $x$ (slower), the right hand $y$ (faster).
+(b) One run (3:4, run 2) of the slowest and of the fastest participant, raw
+trace in grey over the target. Their tempo, gain, MPE and scale-free MPE in
+this run are given under each panel.}
+\label{fig:task}
+\end{figure*}
+
+\subsection{H1 as registered: path error did not fall}
+
+Contrary to H1, MPE did not decrease over runs (Fig.~\ref{fig:practice}a).
+In the registered random-slope model the change per run was
+\est{$b = \HoneSlope$}{\HoneSlopeLow}{\HoneSlopeHigh}{\HoneSlopeP}, and with
+a random intercept only it was a rise of
+\est{$b = \HoneInter$}{\HoneInterLow}{\HoneInterHigh}{\HoneInterP}. The
+direction held in both sensitivity samples: the mechanical QC rules
+(\est{$b = \HoneMech$}{\HoneMechLow}{\HoneMechHigh}{\HoneMechP}) and the
+registered criterion alone
+(\est{$b = \HoneReg$}{\HoneRegLow}{\HoneRegHigh}{\HoneRegP}). Within
+ratios, MPE rose at 2:3 and 4:5 and was flat at 3:4
+(Table~\ref{tab:h1}). The two specifications agree that MPE did not fall;
+whether it rose depends on the random-effects structure.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig2_practice}
+\caption{The nine runs of a session. Mean over participants with 95\% CI
+for (a) MPE, (b) scale-free MPE, (c) gain, (d) tempo and (e) phase locking.
+Colours and markers mark the ratio (2:3 blue circles, 3:4 orange squares,
+4:5 aqua triangles), which changed every three runs in a fixed order.
+Within each ratio, participants moved larger and faster from run to run;
+MPE followed gain, and scale-free MPE stayed flat.}
+\label{fig:practice}
+\end{figure*}
+
+\begin{table*}
+\caption{Change per run in the registered H1 model (random intercept), for
+MPE and the quantities it mixes: estimate with 95\% CI, and $p$. ``All
+ratios'' is the slope averaged over ratios (sum coding); the ratio columns
+come from refits with that ratio as reference. Units per run: display units
+(MPE, scale-free MPE), ratio (gain), figure cycles per second (tempo),
+$R$ (phase locking).}
+\label{tab:h1}
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+Outcome & All ratios & 2:3 & 3:4 & 4:5 \\ \hline
+MPE & \HoneInter{} [\HoneInterLow, \HoneInterHigh] & \MpeBlockA{} [\MpeBlockALow, \MpeBlockAHigh] & \MpeBlockB{} [\MpeBlockBLow, \MpeBlockBHigh] & \MpeBlockC{} [\MpeBlockCLow, \MpeBlockCHigh] \\
+ & $p\,\HoneInterP$ & $p\,\MpeBlockAP$ & $p\,\MpeBlockBP$ & $p\,\MpeBlockCP$ \\
+Gain & \RunGain{} [\RunGainLow, \RunGainHigh] & \GainBlockA{} [\GainBlockALow, \GainBlockAHigh] & \GainBlockB{} [\GainBlockBLow, \GainBlockBHigh] & \GainBlockC{} [\GainBlockCLow, \GainBlockCHigh] \\
+ & $p\,\RunGainP$ & $p\,\GainBlockAP$ & $p\,\GainBlockBP$ & $p\,\GainBlockCP$ \\
+Tempo & \RunTempo{} [\RunTempoLow, \RunTempoHigh] & \TempoBlockA{} [\TempoBlockALow, \TempoBlockAHigh] & \TempoBlockB{} [\TempoBlockBLow, \TempoBlockBHigh] & \TempoBlockC{} [\TempoBlockCLow, \TempoBlockCHigh] \\
+ & $p\,\RunTempoP$ & $p\,\TempoBlockAP$ & $p\,\TempoBlockBP$ & $p\,\TempoBlockCP$ \\
+Scale-free MPE & \RunSf{} [\RunSfLow, \RunSfHigh] & \multicolumn{3}{c}{see Fig.~\ref{fig:slopes}c} \\
+ & $p\,\RunSfP$ & & & \\
+Phase locking & \RunCrp{} [\RunCrpLow, \RunCrpHigh] & \multicolumn{3}{c}{see Fig.~\ref{fig:slopes}e} \\
+ & $p\,\RunCrpP$ & & & \\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\subsection{The rise in path error is a rise in size}
+
+Over the same runs, participants traced larger figures
+(\est{$b = \RunGain$}{\RunGainLow}{\RunGainHigh}{\RunGainP} per run) and
+faster ones
+(\est{$b = \RunTempo$}{\RunTempoLow}{\RunTempoHigh}{\RunTempoP}\Hz{} per
+run), while scale-free MPE
+(\est{$b = \RunSf$}{\RunSfLow}{\RunSfHigh}{\RunSfP}) and phase locking
+(\est{$b = \RunCrp$}{\RunCrpLow}{\RunCrpHigh}{\RunCrpP}) did not change
+(Fig.~\ref{fig:practice}, Fig.~\ref{fig:slopes}). With gain added to the
+registered model as a covariate, the change in MPE per run fell to
+\est{$b = \AdjGain$}{\AdjGainLow}{\AdjGainHigh}{\AdjGainP} (random slope:
+\est{$b = \AdjGainSlope$}{\AdjGainSlopeLow}{\AdjGainSlopeHigh}{\AdjGainSlopeP}).
+With gain and tempo it was
+\est{$b = \AdjGainTempo$}{\AdjGainTempoLow}{\AdjGainTempoHigh}{\AdjGainTempoP}
+(Fig.~\ref{fig:slopes}f). Statistically, the growth of the figure accounts for
+the whole rise in MPE; the data show no improvement in path error once size is held
+constant, and none in phase locking.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig3_run_slopes}
+\caption{Change per run, registered model with a random intercept, 95\% CI.
+(a--e) Averaged over ratios (black diamonds) and within each ratio. (f) The
+change in MPE per run with no covariate, with gain, and with gain and tempo
+as covariates. Gain and tempo rose; scale-free MPE and phase locking did
+not; adjusted for gain, MPE did not change.}
+\label{fig:slopes}
+\end{figure*}
+
+\subsection{Between people, tempo carries path error}
+
+Participants who moved faster had higher MPE (Fig.~\ref{fig:between}b;
+\rci{\BtwTempoMpeR}{\BtwTempoMpeLow}{\BtwTempoMpeHigh}{\BtwTempoMpeP}), and
+so did those who moved larger
+(Fig.~\ref{fig:between}a; \rci{\BtwGainMpeR}{\BtwGainMpeLow}{\BtwGainMpeHigh}{\BtwGainMpeP}).
+Tempo alone explained \RsqPctTempo\% of the variance in participant mean
+MPE, gain alone \RsqPctGain\%, and both together \RsqPctBoth\%. The two
+predictors were themselves coupled: faster participants also moved larger
+(Fig.~\ref{fig:between}d;
+\rci{\BtwTempoGainR}{\BtwTempoGainLow}{\BtwTempoGainHigh}{\BtwTempoGainP}),
+so between people their shares cannot be cleanly separated.
+
+Rescaling did not remove the dependence on tempo. Scale-free MPE still
+correlated with tempo
+(Fig.~\ref{fig:between}c;
+\rci{\BtwTempoSfR}{\BtwTempoSfLow}{\BtwTempoSfHigh}{\BtwTempoSfP}; variance
+explained \RsqPctSfTempo\%), more strongly than with gain
+(\rci{\BtwGainSfR}{\BtwGainSfLow}{\BtwGainSfHigh}{\BtwGainSfP}; variance
+explained \RsqPctSfGain\%). Phase locking, an index that does not depend on
+size, was lower in faster participants
+(\rci{\BtwTempoCrpR}{\BtwTempoCrpLow}{\BtwTempoCrpHigh}{\BtwTempoCrpP}) and
+tracked MPE closely
+(\rci{\BtwCrpMpeR}{\BtwCrpMpeLow}{\BtwCrpMpeHigh}{\BtwCrpMpeP}).
+
+The \QLowN{} participants with the lowest mean MPE (lowest quarter, mean
+MPE \QLowMpe{} against \QRestMpe{} for the other \QRestN) moved at a mean
+tempo of \QLowTempo\Hz, against \QRestTempo\Hz{} for the rest: the rest
+were \QTempoRatio{} times faster (standardised difference $d = \QTempoD$).
+Their gain differed little (\QLowGain{} against \QRestGain), and their
+phase locking was higher (\QLowCrp{} against \QRestCrp). The most accurate
+tracers were above all the slowest.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig4_between}
+\caption{Differences between participants (means over runs, $n = \Nsub$).
+MPE against (a) gain and (b) tempo; (c) scale-free MPE against tempo; (d)
+gain against tempo. Black diamonds: the quarter of participants with the
+lowest MPE; dashed line, least-squares fit. The lowest-error quarter is the
+slowest quarter, and rescaling to the target's size does not change that.}
+\label{fig:between}
+\end{figure*}
+
+\begin{table}
+\caption{Correlations between participants (participant means, Pearson
+$r$, $n = \Nsub$) and within participants (repeated-measures $r$,
+df $= \WinDf$), with 95\% CI. SF, scale-free MPE; PL, phase locking.}
+\label{tab:corr}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+Pair & Between & Within \\ \hline
+Gain, MPE & \BtwGainMpeR{} [\BtwGainMpeLow, \BtwGainMpeHigh] & \WinGainMpeR{} [\WinGainMpeLow, \WinGainMpeHigh] \\
+Tempo, MPE & \BtwTempoMpeR{} [\BtwTempoMpeLow, \BtwTempoMpeHigh] & \WinTempoMpeR{} [\WinTempoMpeLow, \WinTempoMpeHigh] \\
+Gain, SF & \BtwGainSfR{} [\BtwGainSfLow, \BtwGainSfHigh] & \WinGainSfR{} [\WinGainSfLow, \WinGainSfHigh] \\
+Tempo, SF & \BtwTempoSfR{} [\BtwTempoSfLow, \BtwTempoSfHigh] & \WinTempoSfR{} [\WinTempoSfLow, \WinTempoSfHigh] \\
+Tempo, gain & \BtwTempoGainR{} [\BtwTempoGainLow, \BtwTempoGainHigh] & \WinTempoGainR{} [\WinTempoGainLow, \WinTempoGainHigh] \\
+PL, MPE & \BtwCrpMpeR{} [\BtwCrpMpeLow, \BtwCrpMpeHigh] & \WinCrpMpeR{} [\WinCrpMpeLow, \WinCrpMpeHigh] \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{Within people, size carries path error}
+
+From run to run within a person, MPE rose when the trace grew
+(Fig.~\ref{fig:within}a;
+\rci{\WinGainMpeR}{\WinGainMpeLow}{\WinGainMpeHigh}{\WinGainMpeP}) and when
+it sped up (Fig.~\ref{fig:within}b;
+\rci{\WinTempoMpeR}{\WinTempoMpeLow}{\WinTempoMpeHigh}{\WinTempoMpeP}). The
+two changes went together
+(\rci{\WinTempoGainR}{\WinTempoGainLow}{\WinTempoGainHigh}{\WinTempoGainP}).
+Rescaling turned the gain relation around
+(\rci{\WinGainSfR}{\WinGainSfLow}{\WinGainSfHigh}{\WinGainSfP}) but left the
+tempo relation in place (Fig.~\ref{fig:within}c;
+\rci{\WinTempoSfR}{\WinTempoSfLow}{\WinTempoSfHigh}{\WinTempoSfP}). Within
+people, phase locking was unrelated to MPE
+(\rci{\WinCrpMpeR}{\WinCrpMpeLow}{\WinCrpMpeHigh}{\WinCrpMpeP}) and fell as
+the trace grew
+(\rci{\WinGainCrpR}{\WinGainCrpLow}{\WinGainCrpHigh}{\WinGainCrpP}).
+
+The within--between model separates the two levels with both predictors in
+at once (Fig.~\ref{fig:within}d; effects per SD of the predictor, in display
+units). For MPE, a run's excess gain over the person's own mean raised error
+(\est{$b = \WbMpeGainW$}{\WbMpeGainWLow}{\WbMpeGainWHigh}{\WbMpeGainWP}), and
+so, less, did a run's excess tempo
+(\est{$b = \WbMpeTempoW$}{\WbMpeTempoWLow}{\WbMpeTempoWHigh}{\WbMpeTempoWP}).
+Between people, mean tempo carried MPE
+(\est{$b = \WbMpeTempoB$}{\WbMpeTempoBLow}{\WbMpeTempoBHigh}{\WbMpeTempoBP})
+while mean gain showed no clear effect once tempo was in
+(\est{$b = \WbMpeGainB$}{\WbMpeGainBLow}{\WbMpeGainBHigh}{\WbMpeGainBP}).
+For scale-free MPE the gain terms vanished at both levels (within
+\est{$b = \WbSfGainW$}{\WbSfGainWLow}{\WbSfGainWHigh}{\WbSfGainWP}; between
+\est{$b = \WbSfGainB$}{\WbSfGainBLow}{\WbSfGainBHigh}{\WbSfGainBP}), while
+tempo remained within
+(\est{$b = \WbSfTempoW$}{\WbSfTempoWLow}{\WbSfTempoWHigh}{\WbSfTempoWP}) and
+between people
+(\est{$b = \WbSfTempoB$}{\WbSfTempoBLow}{\WbSfTempoBHigh}{\WbSfTempoBP}).
+Rescaling does what it is meant to do: it removes size, and only size.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig5_within}
+\caption{Run-to-run covariation within participants (each run minus the
+participant's own mean; colours and markers mark the ratio). MPE against
+(a) gain and (b) tempo; (c) scale-free MPE against tempo; $r_{rm}$,
+repeated-measures correlation. (d) Within--between mixed model, effects of
+one SD of each predictor with 95\% CI, for MPE (blue circles) and
+scale-free MPE (orange squares).}
+\label{fig:within}
+\end{figure*}
+
+\subsection{Simulation: size and tempo enter by construction}
+
+In the simulation every tracer was equally precise in time. At the target's
+size, MPE grew with tempo alone, from \SimMpeSlowOne{} at the slowest
+tempo to \SimMpeFastOne{} at the fastest (Fig.~\ref{fig:sim}b). At the
+slowest tempo, a trace 20\% too large raised MPE to \SimMpeSlowBig{}
+(Fig.~\ref{fig:sim}a). Rescaling removed the size effect completely
+(scale-free MPE \SimSfSlowBig{} for the large trace and \SimSfSlowOne{} at
+the target's size, slowest tempo; \SimSfFastBig{} and \SimSfFastOne{} at
+the fastest tempo) and left the tempo effect untouched
+(Fig.~\ref{fig:sim}c). Participants' mean scale-free MPE lay above the
+simulated curve at every tempo, as expected for real tracers with errors
+of shape as well as timing, and followed its rise with tempo.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig6_simulation}
+\caption{Simulated tracers with identical timing noise (mean of ten
+replicates and three ratios). (a) MPE against the gain set in the
+simulation, at four tempi. (b) MPE against tempo at three gains. (c)
+Scale-free MPE against tempo: the curves for different gains coincide.
+Grey dots, participant means. Size adds error that rescaling removes; tempo
+adds error that rescaling keeps.}
+\label{fig:sim}
+\end{figure*}
+
+\subsection{H2 as registered: no association between smoothness and flow}
+
+In the registered model (\HtwoN{} runs, \HtwoSub{} participants), momentary
+flow was not associated with SPARC
+(\est{$b = \HtwoReg$}{\HtwoRegLow}{\HtwoRegHigh}{\HtwoRegP} scale points per
+unit SPARC). Adding tempo and gain did not change this
+(\est{$b = \HtwoAdj$}{\HtwoAdjLow}{\HtwoAdjHigh}{\HtwoAdjP}), nor did keeping
+only runs with at least 8 cycles (\HtwoRelN{} runs, \HtwoRelSub{}
+participants;
+\est{$b = \HtwoRel$}{\HtwoRelLow}{\HtwoRelHigh}{\HtwoRelP}; with tempo and
+gain \est{$b = \HtwoRelAdj$}{\HtwoRelAdjLow}{\HtwoRelAdjHigh}{\HtwoRelAdjP};
+Fig.~\ref{fig:h2}). SPARC itself followed tempo within people
+($r = \TempoSparcR$, $p\,\TempoSparcP$): smoothness, like path error,
+depends on how fast the figure is traced.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{fig7_h2}
+\caption{H2. (a) Momentary flow against SPARC, both as run minus the
+participant's own mean. (b) SPARC against tempo, within participants. (c)
+The SPARC coefficient (95\% CI) in the registered model, with tempo and
+gain added, and in runs with at least 8 cycles.}
+\label{fig:h2}
+\end{figure*}

@@ -20,7 +20,7 @@ rebuild the PDF so that no ⟦…⟧ is left (done 9 XII 2026: Zenodo, 10.5281/z
 **Title:** How tempo and movement size enter path error: a short report on a
 preregistered bimanual polyrhythm study in virtual reality
 
-**Authors (order):** Adam Lewartowski; Magdalena Żelazna; Albert Łukasik;
+**Authors (order):** Adam Bartłomiej Lewartowski; Magdalena Żelazna; Albert Łukasik;
 Albina Petiurenko; Karolina Finc. Add each as an OSF contributor
 (bibliographic). ORCID: Albert Łukasik 0000-0002-7283-7999 (from his e-mail,
 8 XII 2026); the others: to collect.

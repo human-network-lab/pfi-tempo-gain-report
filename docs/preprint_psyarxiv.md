@@ -1,5 +1,14 @@
 # PsyArXiv submission — field by field (draft, 2026-12-06)
 
+**Status (9 XII 2026): submitted by AL, awaiting moderation** (decision usually
+within 24–72 hours; the DOI comes with acceptance). PsyArXiv has moved from
+OSF to psyarxiv.org (sign-in through Knowledge Futures), so the form differs
+from the notes below: subjects chosen were Quantitative Methods and
+Perception → Action; data link https://doi.org/10.5281/zenodo.25022958;
+co-authors were listed with an email each and add their ORCID themselves
+after signing in. When the DOI arrives: add it to the Zenodo record as a
+related work and to `data/derived/README.md` in the next data version.
+
 Submitted by AL from his OSF account (osf.io/preprints/psyarxiv → Add a
 preprint). All co-authors (MŻ, AŁ, AP, KF) read the PDF and agreed to the
 preprint (AL, 9 XII 2026). Before submitting: deposit `data/derived/` on OSF

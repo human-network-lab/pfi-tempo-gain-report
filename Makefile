@@ -6,7 +6,7 @@ S := scripts
 
 all: analysis figures report
 
-analysis:  ## 01-07: runs table, questionnaires, dates, H1, H2, decomposition, simulation (~10 min)
+analysis:  ## 01-07, 09: runs table, questionnaires, dates, H1, H2, decomposition, simulation, derived data (~10 min)
 	$(PYTHON) $(S)/01_runs_table.py
 	$(PYTHON) $(S)/02_questionnaires.py
 	$(PYTHON) $(S)/03_session_dates.py
@@ -14,6 +14,7 @@ analysis:  ## 01-07: runs table, questionnaires, dates, H1, H2, decomposition, s
 	$(PYTHON) $(S)/05_h2_registered.py
 	$(PYTHON) $(S)/06_confounds.py
 	$(PYTHON) $(S)/07_simulation.py
+	$(PYTHON) $(S)/09_derived_data.py
 
 figures:  ## 08: reports/figures/fig1-7
 	$(PYTHON) $(S)/08_figures.py

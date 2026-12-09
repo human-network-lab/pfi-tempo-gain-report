@@ -1,9 +1,10 @@
 # PsyArXiv submission — field by field (draft, 2026-12-06)
 
 Submitted by AL from his OSF account (osf.io/preprints/psyarxiv → Add a
-preprint). Before submitting: KF, MŻ and AŁ have read the PDF and agree to
-the preprint (PsyArXiv asks the submitter to confirm this), and the last ⟦…⟧
-in the PDF (derived-data availability) is resolved.
+preprint). All co-authors (MŻ, AŁ, AP, KF) read the PDF and agreed to the
+preprint (AL, 9 XII 2026). Before submitting: deposit `data/derived/` on OSF
+(CC0), put its DOI into `statements.tex` and `data/derived/README.md`, and
+rebuild the PDF so that no ⟦…⟧ is left.
 
 **File:** `manuscript/main.pdf` (rebuild with `make report` first).
 
@@ -11,7 +12,9 @@ in the PDF (derived-data availability) is resolved.
 preregistered bimanual polyrhythm study in virtual reality
 
 **Authors (order):** Adam Lewartowski; Magdalena Żelazna; Albert Łukasik;
-Karolina Finc. Add each as an OSF contributor (bibliographic).
+Albina Petiurenko; Karolina Finc. Add each as an OSF contributor
+(bibliographic). ORCID: Albert Łukasik 0000-0002-7283-7999 (from his e-mail,
+8 XII 2026); the others: to collect.
 
 **Abstract:**
 Path error, the distance of a traced point from a target curve, is a common
@@ -44,8 +47,9 @@ error; speed–accuracy trade-off; virtual reality; preregistration; flow
 
 **Conflict of interest:** none.
 
-**Public data:** not available (raw logs on request; consent covers anonymous
-use only) — or the CC0 DOI, if derived data are deposited.
+**Public data:** Available — the DOI of the OSF data component (derived
+per-run data, CC0, `data/derived/`); raw logs on request (consent covers
+anonymous use only).
 
 **Public code / materials:** https://github.com/human-network-lab/pfi-tempo-gain-report
 

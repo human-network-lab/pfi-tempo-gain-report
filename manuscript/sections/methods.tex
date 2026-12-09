@@ -39,11 +39,18 @@ Philosophy and Social Sciences, Nicolaus Copernicus University in Toru\'n
 \subsection{Task}
 
 Participants stood and wore a Meta Quest 3 headset with a hand
-controller in each hand. Each hand drove one coordinate of a red dot: the
-left hand the horizontal coordinate, which completes $n$ oscillations per
-figure, and the right hand the vertical coordinate, which completes $m$.
-The target Lissajous figure for the ratio $n{:}m$ was shown, together with
-auditory cues and haptic pulses at points of the trajectory. The ratios
+controller in each hand, in a sparse virtual room in bluish tones. Each
+hand drove one coordinate of a ball: the left hand the horizontal coordinate,
+which completes $n$ oscillations per figure, and the right hand the vertical
+coordinate, which completes $m$. The target Lissajous figure for the ratio
+$n{:}m$ was shown as a line. At each end of its range, each hand's movement
+produced a tone and a controller vibration: four tones in all (144, 288, 432
+and 576~Hz), two per hand. Sound and vibration were on, and mirroring off, in
+every run (application log). Motion-to-photon latency was not measured.
+% Scene, tones (AL + Unreal project read, 9 XII 2026); flags checked in the
+% raw logs, 9 XII 2026. Ball colour not reported (AL does not remember the
+% March version; the earlier text said "red dot").
+The ratios
 were presented in a fixed order of rising difficulty, 2:3, 3:4 and 4:5, as
 registered, with three runs of 90~s each, nine runs in all. The application
 did not impose a tempo: participants traced the figure at the speed of
@@ -58,12 +65,12 @@ the score is the mean of the items.
 
 \subsection{Data and measures}
 
-The application logged the dot's position at \FpsMean{}~Hz and, for each
+The application logged the ball's position at \FpsMean{}~Hz and, for each
 run, the target figure it displayed as a closed spline of 500 vertices. All
 measures were computed from these raw logs; no value was taken from earlier
 derived tables.
 
-\emph{Mean path error.} For every frame, the distance from the dot to the
+\emph{Mean path error.} For every frame, the distance from the ball to the
 nearest point on the displayed spline (point-to-segment distance), averaged
 over the run, in the units of the display, in which the target spans about
 $-1$ to $1$ on each axis.
@@ -87,7 +94,7 @@ that participants produced the required polyrhythm (median $f_y/f_x$ of
 continuous relative phase computed from the Hilbert phases of the two
 coordinates \citep{lamb2014}; 1 means a constant phase relation.
 
-\emph{Smoothness.} SPARC of the dot's speed, computed for each figure cycle
+\emph{Smoothness.} SPARC of the ball's speed, computed for each figure cycle
 (cycles segmented at the turning points of the slower hand) and averaged
 over the run \citep{balasubramanian2015}, as in the study's own code
 (cut-off 20~Hz). Values closer to zero mean smoother movement. A run had a
@@ -176,7 +183,7 @@ Exclusion: tracking lost for more than 10 frames &
 QC log of 21 May 2026 (frozen frames, jumps, frame count, two participants) &
 Logged before analysis; the registered-only and mechanical samples are
 reported as sensitivity analyses. \\
-SPARC cycles excluded when dot speed falls below 0.01~m/s &
+SPARC cycles excluded when ball speed falls below 0.01~m/s &
 Not applied; runs with fewer than 8 cycles in a sensitivity analysis &
 Positions are logged in display units, not metres, so the threshold is
 undefined. \\

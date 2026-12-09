@@ -37,14 +37,14 @@ this dataset:
 | `fps`, `duration_s`, `n_frames` | logging rate (Hz), run length (s), frames |
 | `max_freeze`, `freeze_pct`, `max_jump` | longest frozen stretch (frames), % frozen frames, largest single-frame jump (display units) |
 | `qc_dropout`, `qc_freeze`, `qc_spike`, `qc_length`, `qc_pass` | quality-control flags (rules in the report, Methods) |
-| `mpe` | mean path error: mean distance from the dot to the displayed figure (display units; the figure spans about −1 to 1) |
+| `mpe` | mean path error: mean distance from the ball to the displayed figure (display units; the figure spans about −1 to 1) |
 | `pe_sd` | SD of that distance over the run |
 | `gain` | RMS size of the trace ÷ RMS size of the figure (>1 = traced larger) |
 | `mpe_scalefree` | MPE after rescaling the trace to gain 1 |
 | `f_x`, `f_y` | dominant frequency of the left-hand (x, slower) and right-hand (y, faster) coordinate (Hz) |
 | `cycle_hz` | tempo: figure cycles per second |
 | `ratio_produced` | `f_y / f_x` |
-| `sparc`, `sparc_n_cycles`, `sparc_reliable` | smoothness (SPARC of dot speed, per cycle, closer to 0 = smoother), cycles used, ≥ 8 cycles |
+| `sparc`, `sparc_n_cycles`, `sparc_reliable` | smoothness (SPARC of ball speed, per cycle, closer to 0 = smoother), cycles used, ≥ 8 cycles |
 | `crp_r` | n:m phase locking, mean resultant length of the continuous relative phase (1 = constant) |
 | `target_rms` | RMS radius of the displayed figure |
 | `analysed`, `sub_pass` | run / participant in the primary sample (QC log of 21 May 2026) |

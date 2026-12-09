@@ -4,7 +4,7 @@ Submitted by AL from his OSF account (osf.io/preprints/psyarxiv → Add a
 preprint). All co-authors (MŻ, AŁ, AP, KF) read the PDF and agreed to the
 preprint (AL, 9 XII 2026). Before submitting: deposit `data/derived/` on OSF
 (CC0), put its DOI into `statements.tex` and `data/derived/README.md`, and
-rebuild the PDF so that no ⟦…⟧ is left.
+rebuild the PDF so that no ⟦…⟧ is left (done 9 XII 2026: Zenodo, 10.5281/zenodo.25022958).
 
 **File:** `manuscript/main.pdf` (rebuild with `make report` first).
 

@@ -19,10 +19,11 @@ this dataset:
 
 - Lewartowski, A., Żelazna, M., Łukasik, A., Petiurenko, A., & Finc, K.
   (2026). *How tempo and movement size enter path error: a short report on a
-  preregistered bimanual polyrhythm study in virtual reality.* PsyArXiv.
-  ⟦preprint DOI⟧
+  preregistered bimanual polyrhythm study in virtual reality.* (The current
+  reference is linked from the Zenodo record of this dataset.)
 - Lewartowski, A., Żelazna, M., Łukasik, A., Petiurenko, A., & Finc, K.
-  (2026). *PFI derived per-run data* [Data set]. OSF. ⟦dataset DOI⟧
+  (2026). *PFI derived per-run data* [Data set]. Zenodo.
+  <https://doi.org/10.5281/zenodo.25022958>
 
 ## Files
 

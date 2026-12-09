@@ -43,3 +43,15 @@ study: Research Ethics Committee, Faculty of Philosophy and Social Sciences
 NCU, decision 31/2025; Meta Quest 3. Authors: AL, Magdalena Żelazna, Albert
 Łukasik, Karolina Finc (order as in the VFS manuscript; roles to confirm).
 SPARC cut-off is 20 Hz as implemented in the study code.
+
+**Final review (9 XII 2026), post hoc checks.** (1) The spectral tempo
+estimate has a floor at 0.05 Hz and bins of 1/90 Hz; the slowest participants
+trace about three figures per run. Script 10 recomputes tempo from reversals
+(no floor): the two agree (r = .996 between participants) and the
+between-person results are unchanged. (2) The lowest-error quarter is a
+separate slow group with no overlap in tempo; among the other 19, tempo still
+goes with MPE (r = .62) but not clearly with scale-free MPE (.42) or phase
+locking (−.14). The report states both. (3) Methods and the deviations table
+now name the planned N = 30, the 31 codes / 28 complete logs (SUB009 aborted,
+SUB029 partial snapshot only, SUB017 no log), and the registered measures not
+analysed here. Both checks were added after the main results were known.

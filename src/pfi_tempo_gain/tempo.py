@@ -18,8 +18,11 @@ recovered the nominal ratio of every block to three decimals.
 from __future__ import annotations
 
 import numpy as np
+from scipy.signal import butter, filtfilt, find_peaks
 
 F_MIN = 0.05  # Hz
+REVERSAL_LOWPASS_HZ = 1.0
+REVERSAL_PROMINENCE = 0.25  # share of the run's range
 
 
 def dominant_freq(v: np.ndarray, fps: float, f_min: float = F_MIN) -> float:
@@ -52,4 +55,40 @@ def tempo_metrics(x: np.ndarray, y: np.ndarray, fps: float, n: int, m: int) -> d
         f_y=fy,
         cycle_hz=float(np.nanmean([fx / n, fy / m])),
         ratio_produced=fy / fx if fx else float("nan"),
+    )
+
+
+def reversal_freq(v: np.ndarray, fps: float) -> float:
+    """Oscillation frequency from the reversals of one coordinate.
+
+    A check on ``dominant_freq`` that has no frequency floor and no spectral
+    bins (added 9 XII 2026: the slowest runs sit at the first bin above
+    ``F_MIN``). Reversals are the extrema of the 1 Hz low-passed trace with a
+    prominence of at least 25% of the run's range, as in the lab's
+    vr-flow-validation code. Frequency = half-cycles between the first and the
+    last reversal, divided by two and by the time between them. NaN with fewer
+    than three reversals.
+    """
+    v = np.asarray(v, float)
+    if len(v) < 32 or not np.isfinite(v).all() or v.std() == 0:
+        return float("nan")
+    b, a = butter(2, REVERSAL_LOWPASS_HZ / (fps / 2))
+    smooth = filtfilt(b, a, v)
+    prominence = REVERSAL_PROMINENCE * (smooth.max() - smooth.min())
+    upper, _ = find_peaks(smooth, prominence=prominence)
+    lower, _ = find_peaks(-smooth, prominence=prominence)
+    index = np.sort(np.r_[upper, lower])
+    if len(index) < 3:
+        return float("nan")
+    return float((len(index) - 1) / 2 / ((index[-1] - index[0]) / fps))
+
+
+def reversal_metrics(x: np.ndarray, y: np.ndarray, fps: float, n: int, m: int) -> dict:
+    fx = reversal_freq(x, fps)
+    fy = reversal_freq(y, fps)
+    return dict(
+        f_x_rev=fx,
+        f_y_rev=fy,
+        cycle_hz_rev=float(np.mean([fx / n, fy / m])),
+        ratio_produced_rev=fy / fx if fx else float("nan"),
     )

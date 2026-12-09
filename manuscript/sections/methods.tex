@@ -18,9 +18,17 @@ it. Its foreknowledge field states that data from 31 participants had been
 collected and had been neither inspected nor analysed, and no data had
 been viewed before that date. Even so, the outcome was chosen with the data
 in hand, so we read H1 on MPE as a hypothesis registered after data
-collection and before analysis, not as a blind confirmatory test, and
-we report the original outcome's fate in the deviations table
-(Table~\ref{tab:deviations}).
+collection and before analysis, not as a blind confirmatory test. The
+deviations from the registration are listed in Table~\ref{tab:deviations}.
+
+The registration planned 30 participants. Participant codes ran to 31, the
+number the amendment gives; \Nsessions{} of them have a complete session log
+(one session was aborted, one left only a partial record, and for one code no
+log exists). The registration also names measures that this report does not
+analyse: AE-CRP and the variability of path error as secondary outcomes, a
+flow questionnaire after each ratio, and questionnaires of interoceptive
+awareness and dispositional flow before the session. They are outside the
+scope of a report on the path-error metric and are not reported here.
 
 \subsection{Participants}
 
@@ -88,7 +96,13 @@ spectrum, frequencies above 0.05~Hz, parabolic refinement of the peak),
 divided by its share of the ratio ($f_x/n$ and $f_y/m$) and averaged:
 figure cycles per second. The ratio of the two frequencies served as a check
 that participants produced the required polyrhythm (median $f_y/f_x$ of
-\ProducedA, \ProducedB{} and \ProducedC{} for 2:3, 3:4 and 4:5).
+\ProducedA, \ProducedB{} and \ProducedC{} for 2:3, 3:4 and 4:5). This
+estimate cannot fall below 0.05~Hz and resolves steps of 1/90~Hz, which is
+coarse for the slowest runs. As a check, added after the main results were
+known, tempo was also computed from the reversals of each coordinate (extrema
+of the trace low-passed at 1~Hz, with a prominence of at least 25\% of the
+run's range): half-cycles between the first and the last reversal, divided by
+two and by the time between them.
 
 \emph{Phase locking.} The mean resultant length $R$ of the $n{:}m$
 continuous relative phase computed from the Hilbert phases of the two
@@ -142,7 +156,8 @@ repeated-measures correlations for run-to-run covariation within people
 each participant's mean gain and tempo and each run's deviation from them,
 all standardised, together with ratio, for MPE and scale-free MPE. Finally,
 the quarter of participants with the lowest mean MPE was compared with the
-rest.
+rest, and, as a check added after these results, the correlations between
+people were repeated without that quarter.
 
 \subsection{Simulation}
 
@@ -173,8 +188,16 @@ into a macro file, and a check rejects any number typed by hand.
 Registered & Done & Reason \\ \hline
 H1 outcome AE-CRP (16 March 2026) &
 MPE, by the amendment of 14 May 2026 &
-The amendment post-dates all data collection (see text); AE-CRP, the
-secondary outcome, is outside the scope of this report. \\
+The amendment post-dates all data collection (see text). AE-CRP became a
+secondary outcome and is not reported here. \\
+Sample of 30 participants &
+\Nsessions{} complete session logs, \Nsub{} participants analysed &
+Three codes without a complete log; all runs of two participants excluded
+by the QC log. \\
+Secondary and questionnaire measures (AE-CRP, variability of path error,
+flow after each ratio, interoceptive awareness, dispositional flow) &
+Not reported &
+Outside the scope of a report on the path-error metric. \\
 MPE to the analytic curve $(\sin nt, \sin mt)$ &
 MPE to the spline the application displayed in each run &
 The displayed figure is what participants traced; the analytic curve is

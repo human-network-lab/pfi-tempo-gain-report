@@ -29,7 +29,7 @@ error (MPE) falls over runs was not supported: MPE rose (b = 0.0049 [0.0017,
 participants traced larger and faster figures, and with movement size (gain)
 in the model the rise vanished (b = −0.0003 [−0.0032, 0.0026], p = .836).
 Between participants, tempo explained 72% of the variance in mean MPE; the
-quarter with the lowest error moved 4.4 times slower than the rest, and
+quarter with the lowest error moved 4.4 times slower than the rest and formed a separate slow group;
 rescaling each trace to the target's size left this dependence in place.
 Within participants, run-to-run changes in gain drove MPE, and rescaling
 removed them. Movement smoothness was not associated with momentary flow in

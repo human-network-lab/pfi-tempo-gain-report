@@ -69,4 +69,4 @@ any analysis.
 Carried out within the National Science Centre, Poland, PRELUDIUM-24 project
 (UMO-2025/57/N/HS6/02345). Participant payments were funded by the Institute of
 Advanced Studies, Nicolaus Copernicus University in Toruń, through the
-Neurotechnology Scientific Students Club.
+Neurotechtor Scientific Students Club.

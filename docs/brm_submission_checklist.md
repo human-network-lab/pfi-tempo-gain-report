@@ -4,7 +4,7 @@ Guidelines read 9 XII 2026 (link.springer.com/journal/13428/submission-guideline
 Submission: ScholarOne, <https://mc.manuscriptcentral.com/brmic>.
 Decisions (AL, 9 XII 2026): submit without waiting for the PsyArXiv DOI; raw
 logs stay private and the code is illustrated with synthetic raw data;
-funder = Institute of Advanced Studies, NCU (via the Neurotechnology
+funder = Institute of Advanced Studies, NCU (via the Neurotechtor
 Scientific Students Club), PRELUDIUM-24 named only as the project the pilot
 was carried out within.
 

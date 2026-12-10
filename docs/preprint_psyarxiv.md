@@ -69,5 +69,5 @@ analysis plan; amended 14 May 2026, after data collection — see the report).
 
 **Funding:** carried out within the National Science Centre, Poland,
 PRELUDIUM-24 project UMO-2025/57/N/HS6/02345; participant payments funded by
-the Institute of Advanced Studies, NCU, through the Neurotechnology
-Scientific Students Club (Koło Naukowe Neurotechnologii).
+the Institute of Advanced Studies, NCU, through the Neurotechtor
+Scientific Students Club.

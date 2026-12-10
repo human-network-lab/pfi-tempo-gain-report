@@ -50,5 +50,5 @@ study repository (human-network-lab/polyrhythm-flow-interoception, 63c87a2).
 
 Funding: carried out within the NCN PRELUDIUM-24 project UMO-2025/57/N/HS6/02345;
 participant payments from the Institute of Advanced Studies, NCU, through the
-Neurotechnology Scientific Students Club.
+Neurotechtor Scientific Students Club.
 Licence: MIT (code). Raw data are not public (consent covers anonymous use only).

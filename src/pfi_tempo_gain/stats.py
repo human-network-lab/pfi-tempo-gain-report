@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import warnings
 from pathlib import Path
 
@@ -11,7 +12,8 @@ import statsmodels.formula.api as smf
 from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "outputs"
+# PFI_OUT: where the analysis tables go (``make synthetic`` sets outputs_synthetic/)
+OUT = Path(os.environ.get("PFI_OUT", ROOT / "outputs"))
 KEYS = ["sub_id", "block", "run"]
 
 

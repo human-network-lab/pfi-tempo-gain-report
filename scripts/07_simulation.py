@@ -24,6 +24,7 @@ import numpy as np
 import pandas as pd
 
 from pfi_tempo_gain import accuracy, io
+from pfi_tempo_gain.stats import OUT
 
 ROOT = Path(__file__).resolve().parents[1]
 FPS, DURATION = 72.0, 90.0
@@ -86,7 +87,7 @@ def main() -> None:
                     rows.append(dict(ratio=ratio, gain_set=g, tempo=f, rep=rep, **acc))
         print(ratio, "done", flush=True)
     t = pd.DataFrame(rows)
-    t.to_csv(ROOT / "outputs" / "simulation.tsv", sep="\t", index=False,
+    t.to_csv(OUT / "simulation.tsv", sep="\t", index=False,
              float_format="%.6g")
     s = t.groupby(["gain_set", "tempo"])[["mpe", "mpe_scalefree"]].mean().unstack()
     print(s.round(3))

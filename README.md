@@ -17,6 +17,13 @@ make all                       # scripts 01-08, numbers.tex, strict check, PDF
 ```
 
 Raw data are not in the repository; see [`docs/data.md`](docs/data.md).
+
+Without the raw logs, run the whole analysis on synthetic data in the same
+file format (the numbers are illustrations, not the study's results):
+
+```bash
+make synthetic                 # scripts/00 -> data/synthetic/, then 01-10 -> outputs_synthetic/
+```
 `make test` runs the unit tests; `make -C manuscript check-numbers` checks
 that no number in the text is typed by hand.
 
@@ -24,6 +31,7 @@ that no number in the text is typed by hand.
 
 | Path | What |
 |---|---|
+| `scripts/00_synthetic_data.py` | synthetic raw sessions and questionnaires in the study's file formats (`make synthetic`) |
 | `scripts/01_runs_table.py` | per-run QC, MPE, gain, scale-free MPE, tempo, SPARC, phase locking from the raw logs |
 | `scripts/02_questionnaires.py` | momentary flow per run; age (and sex) |
 | `scripts/03_session_dates.py` | session dates against registration and amendment |
@@ -32,7 +40,7 @@ that no number in the text is typed by hand.
 | `scripts/06_confounds.py` | between/within decomposition (exploratory) |
 | `scripts/07_simulation.py` | synthetic tracers: how gain and tempo enter MPE |
 | `scripts/08_figures.py` | figures 1–7 |
-| `manuscript/` | REVTeX report; `make_numbers.py` writes every quoted number |
+| `manuscript/` | REVTeX preprint (`main.tex`) and the Behavior Research Methods version in APA 7 layout (`main_brm.tex`, `make -C manuscript brm`); `make_numbers.py` writes every quoted number |
 | `preregistration/` | OSF ysd2n, original and amended, verbatim |
 | `docs/decisions/` | analytic decisions |
 

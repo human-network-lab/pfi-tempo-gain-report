@@ -13,3 +13,6 @@ manuscript/*.blg
 manuscript/*.log
 manuscript/*.out
 manuscript/*Notes.bib
+# make synthetic: regenerated, never committed
+data/synthetic/
+outputs_synthetic/

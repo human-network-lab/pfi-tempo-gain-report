@@ -19,10 +19,11 @@ from pathlib import Path
 
 import pandas as pd
 
+from pfi_tempo_gain import stats
 from pfi_tempo_gain.io import QUESTIONNAIRES
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "outputs"
+OUT = stats.OUT
 XLSX = QUESTIONNAIRES / "Badanie FLOW.xlsx"
 BLOCKS = (23, 34, 45)
 

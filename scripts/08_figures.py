@@ -9,6 +9,7 @@ as well, because two of the colours are below 3:1 contrast on white).
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import matplotlib as mpl
@@ -21,7 +22,7 @@ from pfi_tempo_gain import io
 from pfi_tempo_gain.stats import OUT, load
 
 ROOT = Path(__file__).resolve().parents[1]
-FIG = ROOT / "reports" / "figures"
+FIG = Path(os.environ.get("PFI_FIG", ROOT / "reports" / "figures"))
 
 # ---- style ---------------------------------------------------------------
 TEXT, TEXT2, GRID = "#191919", "#666666", "#e6e6e6"

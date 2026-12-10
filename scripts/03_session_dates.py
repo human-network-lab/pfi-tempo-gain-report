@@ -15,6 +15,7 @@ from pathlib import Path
 import pandas as pd
 
 from pfi_tempo_gain import io
+from pfi_tempo_gain.stats import OUT
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTERED = date(2026, 3, 16)
@@ -34,7 +35,7 @@ def main() -> None:
                          after_registration=day > REGISTERED,
                          before_amendment=day < AMENDED))
     t = pd.DataFrame(rows).sort_values("session_date")
-    t.to_csv(ROOT / "outputs" / "session_dates.tsv", sep="\t", index=False)
+    t.to_csv(OUT / "session_dates.tsv", sep="\t", index=False)
     print(t.session_date.min(), "to", t.session_date.max(),
           "| all after registration:", bool(t.after_registration.all()),
           "| all before amendment:", bool(t.before_amendment.all()))

@@ -1,0 +1,77 @@
+% Behavior Research Methods submission version of the PFI short report.
+% Same text, numbers, figures and references as main.tex (the PsyArXiv
+% preprint); only the frame differs: APA 7 manuscript layout (double spacing,
+% 1" margins, running head, page numbers top right), title page with the
+% corresponding author's address, the journal's 'Declarations' section and
+% the Open Practices Statement right before the references (BRM submission
+% guidelines, read 9 XII 2026). `make brm` builds main_brm.pdf.
+\documentclass[man, a4paper, donotrepeattitle, floatsintext, natbib]{apa7}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{stmaryrd}
+\usepackage{placeins}
+\usepackage[capitalise, nameinlink]{cleveref}
+\graphicspath{{../reports/figures/}{figures/}}
+\definecolor{linkblue}{HTML}{184F95}
+\hypersetup{colorlinks, linkcolor=linkblue, citecolor=linkblue,
+  urlcolor=linkblue, pdfborder={0 0 0}}
+\newcommand{\tbd}[1]{\ensuremath{\llbracket}#1\ensuremath{\rrbracket}}
+% REVTeX's ruled table environment, used by the shared section files:
+% here it only shrinks a table that is wider than the text block.
+\usepackage{adjustbox}
+\newenvironment{ruledtabular}{\begin{adjustbox}{max width=\linewidth, center}}{\end{adjustbox}}
+
+\input{numbers}
+\newcommand{\est}[4]{#1 [#2, #3], $p\,#4$}
+\newcommand{\rci}[4]{$r = #1$ [#2, #3], $p\,#4$}
+\newcommand{\Hz}{\,Hz}
+
+\title{How tempo and movement size enter path error: a short report on a
+preregistered bimanual polyrhythm study in virtual reality}
+\shorttitle{Tempo and movement size in path error}
+
+% Order and affiliations as in main.tex.
+\authorsnames[{1,2},3,1,3,4]{Adam Bart\l{}omiej Lewartowski, Magdalena \.Zelazna,
+  Albert \L{}ukasik, Albina Petiurenko, Karolina Finc}
+\authorsaffiliations{
+  {Doctoral School of Social Sciences, Nicolaus Copernicus University in Toru\'n},
+  {Institute of Advanced Studies, Nicolaus Copernicus University in Toru\'n},
+  {Faculty of Philosophy and Social Sciences, Nicolaus Copernicus University in Toru\'n},
+  {Institute of Advanced Studies, Centre for Modern Interdisciplinary
+   Technologies, Nicolaus Copernicus University in Toru\'n}}
+
+\authornote{
+  \addORCIDlink{Adam Bart\l{}omiej Lewartowski}{0009-0004-6655-0993}
+
+  \addORCIDlink{Albert \L{}ukasik}{0000-0002-7283-7999}
+
+  A preprint of this article is available on PsyArXiv. The study was
+  preregistered at \url{https://osf.io/ysd2n}.
+
+  Correspondence concerning this article should be addressed to Adam
+  Bart\l{}omiej Lewartowski, Institute of Advanced Studies, Nicolaus
+  Copernicus University in Toru\'n, Wile\'nska 4, 87-100 Toru\'n, Poland.
+  Email: lewartowski@doktorant.umk.pl}
+% Telephone: given in the ScholarOne account (AL), not printed here.
+
+\abstract{\input{sections/abstract}}
+\keywords{bimanual coordination, polyrhythm, Lissajous feedback, path error,
+  speed--accuracy trade-off, virtual reality, preregistration, flow}
+
+\begin{document}
+\maketitle
+
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/declarations_brm}
+
+\bibliographystyle{apa-doi}
+\bibliography{references}
+
+\end{document}

@@ -21,10 +21,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from pfi_tempo_gain import accuracy, coordination, io, qc, sparc, tempo
+from pfi_tempo_gain import accuracy, coordination, io, qc, sparc, stats, tempo
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "outputs"
+OUT = stats.OUT
 SPARC_MIN_CYCLES = 8  # study rule (05_aggregate, 21.05.2026): fewer -> SPARC unreliable
 
 # Run exclusions decided in the study's QC log of 21.05.2026, before any outcome

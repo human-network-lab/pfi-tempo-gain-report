@@ -20,13 +20,17 @@ written by hand, not by this script.
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import pandas as pd
 
+from pfi_tempo_gain import stats
+
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "outputs"
-DEST = ROOT / "data" / "derived"
+OUT = stats.OUT
+# PFI_DERIVED: ``make synthetic`` writes its package outside data/derived/
+DEST = Path(os.environ.get("PFI_DERIVED", ROOT / "data" / "derived"))
 
 
 def age_band(age: float) -> str:

@@ -48,7 +48,7 @@ step 6, Submit.
 - [x] Push the repository (`main`) so that `make synthetic` and `main_brm.tex` are public at the URL in the manuscript.
 - [ ] Optional: archive a GitHub release on Zenodo for a persistent code DOI (BRM asks for a "trusted repository"; GitHub alone may be questioned).
 - [ ] Remaining author ORCIDs (only AL and AŁ are on the title page).
-- [ ] After the PsyArXiv DOI arrives: tell the editorial office and add it to the Zenodo record as a related work.
+- [x] After the PsyArXiv DOI arrives: tell the editorial office and add it to the Zenodo record as a related work (doi:10.31234/wcfmf; Zenodo related work and e-mail `docs/brm_email_preprint_doi.md`, 11 XII 2026).
 
 ## Points a reviewer may raise (not changed now)
 

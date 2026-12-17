@@ -26,7 +26,11 @@
 % REVTeX's ruled table environment, used by the shared section files:
 % here it only shrinks a table that is wider than the text block.
 \usepackage{adjustbox}
-\newenvironment{ruledtabular}{\begin{adjustbox}{max width=\linewidth, center}}{\end{adjustbox}}
+% Psychological Research version: tables single-spaced and capped at the text
+% height, because the deviations table (Table 2) ran 237 pt past the bottom of
+% the page at double spacing and its last rows were cut off (17 XII 2026).
+\newenvironment{ruledtabular}{\renewcommand{\baselinestretch}{1}\selectfont
+  \begin{adjustbox}{max width=\linewidth, max totalheight=0.9\textheight, center}}{\end{adjustbox}}
 
 \input{numbers}
 \newcommand{\est}[4]{#1 [#2, #3], $p\,#4$}

@@ -43,3 +43,15 @@ Branch: `submission/psych-research`.
 
 - The VR application itself is not shared; the task is described in Methods.
 - The amendment of 14 May 2026 post-dates data collection; disclosed in Methods and in the deviations table.
+
+## Submitted 17 XII 2026
+
+Submitted by AL in the Springer Nature system (Snapp), submission ID
+`b6ba2c31-3db9-46ea-9368-c9bd473907a4`, v1.0, status "technical check".
+The journal e-mails the Springer account address (adam.lewartowski@gmail.com),
+not the UMK address on the title page. In Review (Research Square): No.
+Manuscript uploaded as `manuscript/psyres_upload/source_latex.zip` (commit
+c6de8f9; Table 2 fix included).
+
+Open: the PsyArXiv preprint and the BRM PDF were built before the Table 2 fix
+and lose its last two rows; replace the preprint PDF with a fixed build.

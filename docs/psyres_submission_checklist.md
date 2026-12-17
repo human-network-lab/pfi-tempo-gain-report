@@ -29,7 +29,7 @@ Branch: `submission/psych-research`.
 - [x] Public Significance Statement, 2–3 sentences, 60–80 words, own page (`sections/significance_psyres.tex`, 71 words). **AL to approve the wording.**
 - [x] Use of the AI assistant stated in the Method section (`sections/ai_use_psyres.tex`).
 - [x] "Statements and Declarations": competing interests (with the journal's sentence on control of primary data), data and code availability, author contributions.
-- [ ] Ethics section before the references with the approval number (31/2025) and the **Declaration of Helsinki**: the Helsinki clause is in the PDF in ⟦brackets⟧ until AL checks it against the approval. Then remove `\tbd{…}` in `sections/declarations_psyres.tex`.
+- [x] Ethics section before the references with the approval number (31/2025) and the Declaration of Helsinki (clause confirmed by AL 17 XII 2026).
 - [x] Informed consent statement in the same section.
 - [x] Sample size justified in Methods (planned N = 30, analysed 26); the journal asks how N was decided, not for post hoc power.
 - [x] References: name–year citations, APA 7 list with DOIs as links.
